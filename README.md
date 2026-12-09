@@ -107,11 +107,11 @@ Ao longo da minha trajetória, desenvolvi sistemas e aplicações para diferente
 ## 📊 GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fabianobasso&show_icons=true&hide_border=true&theme=default&title_color=1F6FD1&icon_color=19B6C9" alt="Estatísticas do GitHub" />
+  <img src="./profile/stats.svg" alt="Estatísticas do GitHub">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabianobasso&layout=compact&hide_border=true&theme=default&title_color=1F6FD1" alt="Linguagens mais usadas" />
+  <img src="./profile/top-langs.svg" alt="Linguagens mais usadas">
 </p>
 
 ---
