@@ -1,5 +1,12 @@
+
 <h1 align="center">Fabiano Basso Antonio</h1>
-<h3 align="center">Desenvolvedor Full Stack Sênior & Líder Técnico</h3>
+<h3 align="center">Desenvolvedor Full Stack Sênior</h3>
+
+<p align="center">
+  PHP · Node.js · Python · Java · TypeScript · React · Vue.js
+  <br>
+  Arquitetura de Software & IA
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/fabiano-basso"><img src="https://img.shields.io/badge/LinkedIn-1F6FD1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -13,14 +20,16 @@
 
 ## 👋 Sobre mim
 
-Programo desde 2003 e desenvolvo software de ponta a ponta: do modelo de dados e da API ao front web e ao app mobile. Minha carreira começou no freelancing, em projetos completos nos quais atuei sozinho como **PO, QA e Full Stack**, e hoje inclui **liderança técnica** em sistemas **GovTech** para **saúde** e **educação**, usados por hospitais, UPAs e escolas municipais.
+Desenvolvedor Full Stack com experiência em tecnologia desde 2003, atuando no desenvolvimento de software, sistemas de negócio, integrações e soluções web e mobile.
 
-Acredito que cada problema tem uma solução ideal, e que encontrá-la com criatividade, clareza de arquitetura e código sustentável é o que separa entregar de resolver.
+Atuo em todo o ciclo de desenvolvimento, desde o levantamento de requisitos, modelagem de dados e definição da solução técnica até a implementação, integração e evolução dos sistemas. Ao longo da minha trajetória, trabalhei em projetos de diferentes segmentos, incluindo sistemas de gestão, plataformas digitais e soluções para as áreas de saúde e educação.
 
-- 🧭 Liderança técnica, arquitetura e revisão de código
-- 🧱 Do legado ao moderno: PHP 5.5 até 8.3, manutenção e evolução de sistemas em produção
-- 📈 Observabilidade e confiabilidade: Grafana, Prometheus, CI/CD
-- 🤖 Uso Claude e ChatGPT diariamente em arquitetura, code review e documentação, sempre com validação técnica
+Tenho experiência com arquitetura de software, liderança técnica, otimização de bancos de dados, infraestrutura e automação de processos, sempre buscando soluções sustentáveis, eficientes e alinhadas às necessidades do negócio.
+
+- 🧭 Arquitetura de software, liderança técnica e revisão de código.
+- 🧱 Desenvolvimento e evolução de sistemas, do legado a arquiteturas modernas.
+- 📈 Otimização de desempenho, bancos de dados e processos de CI/CD.
+- 🤖 Uso de ferramentas de IA como apoio ao desenvolvimento, análise, revisão de código e documentação.
 
 ---
 
@@ -52,59 +61,69 @@ Acredito que cada problema tem uma solução ideal, e que encontrá-la com criat
 ![MongoDB](https://img.shields.io/badge/MongoDB-0B1F3A?style=flat-square&logo=mongodb&logoColor=19B6C9)
 ![Redis](https://img.shields.io/badge/Redis-0B1F3A?style=flat-square&logo=redis&logoColor=19B6C9)
 
-**Infra, DevOps e Observabilidade**
+**Infraestrutura, DevOps e Observabilidade**
 
 ![AWS](https://img.shields.io/badge/AWS-0B1F3A?style=flat-square&logo=amazonwebservices&logoColor=19B6C9)
 ![Docker](https://img.shields.io/badge/Docker-0B1F3A?style=flat-square&logo=docker&logoColor=19B6C9)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0B1F3A?style=flat-square&logo=kubernetes&logoColor=19B6C9)
+![Bitbucket Pipelines](https://img.shields.io/badge/Bitbucket_Pipelines-0B1F3A?style=flat-square&logo=bitbucket&logoColor=19B6C9)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0B1F3A?style=flat-square&logo=githubactions&logoColor=19B6C9)
 ![Grafana](https://img.shields.io/badge/Grafana-0B1F3A?style=flat-square&logo=grafana&logoColor=19B6C9)
 ![Prometheus](https://img.shields.io/badge/Prometheus-0B1F3A?style=flat-square&logo=prometheus&logoColor=19B6C9)
 ![Twilio](https://img.shields.io/badge/Twilio-0B1F3A?style=flat-square&logo=twilio&logoColor=19B6C9)
 
-> 📚 **Estudo e projetos pessoais:** Laravel e Spring Boot.
+> 📚 **Estudos e projetos pessoais:** Laravel e Spring Boot.
 
 ---
 
 ## 🚀 Projetos em destaque
 
-Boa parte do que construí foi sob contrato com **NDA**, por isso o código-fonte não é público. Os projetos abaixo estão descritos de forma genérica, quase todos feitos por mim do zero e com manutenção contínua.
+Ao longo da minha trajetória, desenvolvi sistemas e aplicações para diferentes segmentos. Alguns projetos foram realizados sob contrato de confidencialidade (NDA), por isso seus códigos-fonte e detalhes específicos não estão disponíveis publicamente.
 
-| Projeto | Ano | Stack | Destaques |
+| Projeto | Período | Stack | Destaques |
 |---|---|---|---|
-| 🚚 **Plataforma de Entregas Rápidas** | 2020 | PHP (Slim) · Vue.js | 3 níveis de serviço, rastreamento em tempo real via Google Maps API e otimização de rotas com combinação de entregas |
-| 🐾 **Sistema para Clínica Veterinária** | 2017–2018 | PHP (Slim) · Vue.js · PostgreSQL | Multi-tenant, Row-Level Security, auditoria de dados e logística de busca e entrega de pets com Google Maps |
-| 🏗️ **Gestão para Loja de Material de Construção** | 2015–2018 | Angular · Java · MySQL | Orçamentos convertidos em pedido, múltiplas unidades de medida, estoque com lotes, entregas e crediário |
-| 👕 **Gestão para Loja de Roupas** | 2010–2015 | Angular · PHP · PostgreSQL | Grade cor x tamanho, PDV com comissões, condicional, trocas com vale-crédito e cashback |
-| 🎫 **Sistema de Chamados (Help Desk)** | 2006–2010 | CakePHP · PHP · MySQL | Roteamento, prioridades e SLA, histórico, notificações e painéis de atendimento |
+| 🚚 **Plataforma de Entregas Rápidas** | 2018–2019 | PHP (Slim) · Vue.js | Três modalidades de entrega, rastreamento em tempo real com Google Maps API e otimização de rotas com combinação de entregas |
+| 🕒 **Sistema de Controle de Ponto** | 2020–2021 | Python · Django · React · React Native | Aplicação web e mobile, áreas para funcionários e gestores, registro de ponto e gerenciamento de jornadas |
+| 🐾 **Sistema para Clínica Veterinária** | 2017–2018 | PHP (Slim) · Vue.js · PostgreSQL | Arquitetura multi-tenant, Row-Level Security, auditoria de dados e logística de busca e entrega de pets com Google Maps |
+| 🏗️ **Gestão para Loja de Material de Construção** | 2015–2018 | Angular · Java · MySQL | Orçamentos convertidos em pedidos, múltiplas unidades de medida, controle de estoque por lotes, entregas e crediário |
+| 👕 **Gestão para Loja de Roupas** | 2010–2015 | Angular · PHP · PostgreSQL | Grade de produtos por cor e tamanho, PDV com comissões, vendas condicionais, trocas com vale-crédito e cashback |
+| 🎫 **Sistema de Chamados (Help Desk)** | 2006–2010 | CakePHP · PHP · MySQL | Roteamento de chamados, prioridades e SLA, histórico, notificações e painéis de atendimento |
 
-➡️ Veja todos os projetos, com detalhes, no [portfólio](https://fabianobasso.github.io/portfolio/).
+➡️ Confira outros projetos e detalhes no [portfólio](https://fabianobasso.github.io/portfolio/).
 
 ---
 
 ## 🧭 Trajetória
 
-- **2025 – hoje** · **Evva Tecnologia** (GovTech): sistema de educação para a rede municipal de ensino (Redis, AWS, integração Twilio com SMS/WhatsApp)
-- **2021 – 2025** · **Troupe Tecnologia** (GovTech): líder de projeto em sistemas de **saúde** (hospitais e UPAs) e **educação** (escolas municipais)
-- **2016 – 2020** · Frontend em agência de marketing, suporte e infraestrutura de TI (Linux, virtualização, pfSense) e projetos freelance
-- **2003 – 2018** · Primeiros sistemas e freelas: sites, Help Desk e sistemas de gestão para o varejo
-- **Hoje** · 🎓 Cursando Ciência da Computação na Unisul (EAD), conclusão prevista em julho de 2028
+- **2025 – atual** · **EVVA Tecnologia**: desenvolvimento Full Stack de soluções para gestão municipal nas áreas de saúde e educação, em uma empresa privada de tecnologia.
+- **2021 – 2025** · **Troupe Tecnologia**: desenvolvimento Full Stack e atuação como Líder Técnico de Projeto.
+- **2018 – 2020** · **Apoio Informática**: suporte técnico, infraestrutura, servidores Linux, virtualização e redes.
+- **2016 – 2019** · Experiências em desenvolvimento frontend, marketing digital e suporte de TI.
+- **2003 – 2021** · **Projetos freelance**: desenvolvimento de websites, sistemas de gestão, plataformas e aplicações personalizadas.
+- **Formação** · Ciência da Computação (Unisul, EAD), conclusão prevista para o primeiro semestre de 2028.
 
 ---
 
 ## 📊 GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fabianobasso&show_icons=true&hide_border=true&theme=transparent&title_color=1F6FD1&icon_color=19B6C9" alt="Estatísticas do GitHub">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabianobasso&layout=compact&hide_border=true&theme=transparent&title_color=1F6FD1" alt="Linguagens mais usadas">
+  <img src="https://github-readme-stats.vercel.app/api?username=fabianobasso&show_icons=true&hide_border=true&theme=default&title_color=1F6FD1&icon_color=19B6C9" alt="Estatísticas do GitHub" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabianobasso&layout=compact&hide_border=true&theme=default&title_color=1F6FD1" alt="Linguagens mais usadas" />
 </p>
 
 ---
 
 ## 🤝 Vamos conversar?
 
-Procuro posições de **Desenvolvedor Full Stack Sênior / Líder Técnico**, com interesse em GovTech, healthtech, edtech e empresas de produto. Também aceito projetos freelance: se você tem uma ideia, posso ajudar a tirá-la do papel e apresentar a melhor solução.
+Estou aberto a oportunidades como **Desenvolvedor Full Stack Sênior**, com interesse em arquitetura de software, desenvolvimento de produtos, modernização de sistemas e soluções escaláveis.
 
-📌 **Portfólio:** [fabianobasso.github.io/portfolio](https://fabianobasso.github.io/portfolio/)
-💼 **LinkedIn:** [linkedin.com/in/fabiano-basso](https://www.linkedin.com/in/fabiano-basso)
-📧 **E-mail:** [fabiano.basso2017@gmail.com](mailto:fabiano.basso2017@gmail.com)
+Tenho interesse em contribuir com equipes que valorizam qualidade técnica, colaboração e evolução contínua de seus produtos.
+
+📌 **Portfólio:** [fabianobasso.github.io/portfolio](https://fabianobasso.github.io/portfolio/)  
+💼 **LinkedIn:** [linkedin.com/in/fabiano-basso](https://www.linkedin.com/in/fabiano-basso)  
+📧 **E-mail:** [fabiano.basso2017@gmail.com](mailto:fabiano.basso2017@gmail.com)  
 💬 **WhatsApp:** [Enviar mensagem](https://api.whatsapp.com/send?phone=5548988169638)
+
